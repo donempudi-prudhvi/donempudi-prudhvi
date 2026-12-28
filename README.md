@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:7F5AF0,100:F75C7E&text=Hi,%20I%27m%20Prudhvi&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Lead%20at%20Salesforce%20%7C%20Java%20%7C%20System%20Design&descSize=18&descAlignY=57&animation=fadeIn" alt="Hi, I'm Prudhvi. Lead at Salesforce, Java, System Design" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:7F5AF0,100:F75C7E&text=Hi,%20I%27m%20Prudhvi&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Lead,%20Technical%20Support,%20Salesforce&descSize=18&descAlignY=57&animation=fadeIn" alt="Hi, I'm Prudhvi. Lead, Technical Support, Salesforce" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About me
 
-- 🔧 **Lead** at **Salesforce**, based in Hyderabad, India
+- 🔧 **Lead, Technical Support, Salesforce**, based in Hyderabad, India
 - 🛒 Building **[Shopstream](https://github.com/donempudi-prudhvi/shopstream)**, a Java microservices backend, and writing down every step
 - 📚 Deep in **data structures, algorithms and system design**, Java first
 - 😄 Big believer in humor that lifts people up and never puts them down
